@@ -1,0 +1,22 @@
+class Swap {
+    int a;
+    int b;
+    Swap(int a,int b)
+    {
+        this.a=a;
+        this.b=b;
+    }
+    void swap()
+    {
+        int temp=a;
+        a=b;
+        b=temp;
+        System.out.println("after the swapping:"+a+" "+b);
+    }
+}
+    public class Main{
+        public static void main(String[] args){
+            Swap obj=new Swap(10,20);
+            obj.swap();
+        }
+    }
